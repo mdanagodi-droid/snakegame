@@ -71,7 +71,7 @@ Use the on-screen arrow buttons to control the snake.
 ### Step 1: Download or clone the project
 
 ```bash
-git clone https://github.com/your-username/snake-game.git
+git clone https://github.com/mdanagodi-droid/snakegame.git
 ```
 
 ### Step 2: Open the project
