@@ -77,7 +77,7 @@ git clone https://github.com/mdanagodi-droid/snakegame.git
 ### Step 2: Open the project
 
 ```text
-cd snake-game
+cd snakegame
 ```
 
 ### Step 3: Run the game
