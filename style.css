@@ -1,0 +1,138 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    text-align: center;
+    background: #1f2937;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 15px;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#gameCanvas {
+    background: #0f172a;
+
+    border: 4px solid #374151;
+
+    display: block;
+
+    max-width: 100%;
+}
+
+.game-over {
+    display: none;
+
+    margin-top: 15px;
+
+    padding: 15px;
+
+    background: #374151;
+
+    border-radius: 10px;
+}
+
+.game-over h2 {
+    margin-bottom: 10px;
+}
+
+.game-over button {
+    margin-top: 10px;
+
+    padding: 10px 20px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #22c55e;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.game-over button:hover {
+    background: #16a34a;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+.controls button {
+    width: 55px;
+    height: 45px;
+
+    margin: 3px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #374151;
+
+    color: white;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #4b5563;
+}
+
+.instructions {
+    margin-top: 15px;
+
+    color: #9ca3af;
+
+    font-size: 14px;
+}
+
+@media (max-width: 500px) {
+
+    .game-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    #gameCanvas {
+        width: 100%;
+        height: auto;
+    }
+}
